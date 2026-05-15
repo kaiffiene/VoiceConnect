@@ -1,0 +1,21 @@
+{
+  "name": "voiceconnect",
+  "version": "1.0.0",
+  "description": "Twilio Voice and SMS integration tool for web applications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["twilio", "sms", "voice", "voip", "nodejs"],
+  "author": "Jishan Ali",
+  "license": "MIT",
+  "dependencies": {
+    "twilio": "^4.0.0",
+    "express": "^4.18.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
